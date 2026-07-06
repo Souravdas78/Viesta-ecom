@@ -33,6 +33,17 @@
   z-index: 1;
 }
 
+/* Custom radial gradient slide backgrounds */
+.carousel__slide.slide-1 {
+  background: radial-gradient(circle at 75% 50%, #ffffff 0%, #d2e9f9 100%);
+}
+.carousel__slide.slide-2 {
+  background: radial-gradient(circle at 75% 50%, #ffffff 0%, #ebdff6 100%);
+}
+.carousel__slide.slide-3 {
+  background: radial-gradient(circle at 75% 50%, #ffffff 0%, #e5f4e7 100%);
+}
+
 .carousel__slide.active {
   opacity: 1;
   visibility: visible;
@@ -55,8 +66,21 @@
   flex-direction: column;
   align-items: flex-start;
   text-align: left;
-  row-gap: 1.25rem;
+  row-gap: 1rem;
   animation: slideInText 0.8s ease-out;
+}
+
+.carousel__tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #1c2738;
+  background-color: rgba(28, 39, 56, 0.08);
+  padding: 4px 12px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.25rem;
+  display: inline-block;
 }
 
 .carousel__rating {
@@ -133,6 +157,11 @@
   border-radius: 8px;
 }
 
+/* Floating micro-animation for active product slide image */
+.carousel__slide.active .carousel__image img {
+  animation: floatImage 5s ease-in-out infinite alternate;
+}
+
 /* Navigation dots */
 .carousel__dots {
   position: absolute;
@@ -145,21 +174,22 @@
 }
 
 .carousel__dots .dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
   background-color: rgba(0, 0, 0, 0.2);
   cursor: pointer;
-  transition: background-color 0.3s ease, transform 0.3s ease;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   border: none;
 }
 
 .carousel__dots .dot.active {
+  width: 24px;
   background-color: #1c2738;
-  transform: scale(1.25);
+  border-radius: 4px;
 }
 
-/* Entry animations */
+/* Entry and float animations */
 @keyframes slideInText {
   from { opacity: 0; transform: translateX(-30px); }
   to   { opacity: 1; transform: translateX(0); }
@@ -168,6 +198,11 @@
 @keyframes slideInImg {
   from { opacity: 0; transform: translateX(30px); }
   to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes floatImage {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-12px); }
 }
 
 /* =============================================

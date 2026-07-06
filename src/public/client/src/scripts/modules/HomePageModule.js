@@ -6,7 +6,7 @@ import {
 import { GetProductsByCategory } from "./ApiService.js";
 import { getFormLocalStorage } from "./utility.js";
 
-const INITIAL_SHOW_COUNT = 4; // Products shown before "Show More"
+const INITIAL_SHOW_COUNT = 6; // Products shown before "Show More"
 
 /**
  * Renders a list of products in a given section based on the specified category.
