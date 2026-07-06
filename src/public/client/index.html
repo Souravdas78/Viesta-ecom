@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vestia</title>
+    <!-- ======== FAVICON ======== -->
+    <link
+      rel="shortcut icon"
+      href="/src/assets/favicon.ico"
+      type="image/x-icon"
+    />
+
+    <!-- ======== STYLES FILE ======== -->
+    <link rel="stylesheet" href="/src/styles/main.css" />
+
+    <!-- ===== ICON LIBRARY ====== -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+      <!-- Main Top Nav -->
+      <nav class="nav">
+        <div class="nav__logo-wrapper">
+          <!-- Logo -->
+          <a href="/" class="nav__logo">Vestia</a>
+        </div>
+        
+        <!-- Deliver to Location -->
+        <div class="nav__location" id="nav-location">
+          <i class="ri-map-pin-line"></i>
+          <div class="nav__location-text">
+            <span class="nav__location-hello">Deliver to</span>
+            <span class="nav__location-dest">India</span>
+          </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="nav__search-container">
+          <select class="nav__search-select">
+            <option>All Departments</option>
+            <option>Electronics</option>
+            <option>Men's Fashion</option>
+            <option>Women's Fashion</option>
+            <option>Home &amp; Kitchen</option>
+            <option>New Arrivals</option>
+          </select>
+          <input type="text" placeholder="Search Vestia..." class="nav__search-input" />
+          <button type="button" class="nav__search-btn">
+            <i class="ri-search-line"></i>
+          </button>
+        </div>
+
+        <div class="nav__action">
+          <!-- User Register / Account -->
+          <button class="nav__user-btn" id="register_open-btn">
+            <span class="nav__user-hello" id="register-In">Hello, Sign in</span>
+            <span class="nav__user-action">
+              <i class="ri-user-3-line hide__element" id="user-Icon"></i> Account & Lists
+            </span>
+          </button>
+
+          <!-- Cart -->
+          <a href="cart.html" class="cart__bth">
+            <i class="ri-shopping-cart-2-line"></i>
+            <span class="item__counter">0</span>
+          </a>
+        </div>
+      </nav>
+
+      <!-- Sub Navigation Bar -->
+      <div class="nav-sub">
+        <div class="nav-sub__container">
+          <a href="#" class="nav-sub__link nav-sub__link-bold">
+            <i class="ri-menu-line"></i> All
+          </a>
+          <a href="#arrival-section" class="nav-sub__link">Today's Deals</a>
+          <a href="#electronics-section" class="nav-sub__link">Electronics</a>
+          <a href="#menswear-section" class="nav-sub__link">Men's Wear</a>
+          <a href="#womenwear-section" class="nav-sub__link">Women's Wear</a>
+          <a href="#homekitchen-section" class="nav-sub__link">Home & Kitchen</a>
+          <a href="#" class="nav-sub__link">Customer Service</a>
+          <a href="#" class="nav-sub__link">Registry</a>
+          <a href="#" class="nav-sub__link">Gift Cards</a>
+          <a href="#" class="nav-sub__link">Sell</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ========== REGISTER ========== -->
+    <dialog class="register__dialog" id="register-dialog">
+      <form class="dialog__wrapper">
+        <!-- Header -->
+        <div class="dialog__header">
+          <h5 class="register__title">Register with Vestia</h5>
+          <span class="register__subtitle">
+            Unlock a world of fashion, discounts, and surprises!</span
+          >
+          <!-- Close Btn -->
+          <button
+            type="button"
+            class="close__dialog"
+            id="close-dialog"
+            autofocus
+          >
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+        <!-- Content -->
+        <div class="dialog__content">
+          <label for="register_input">Email address</label>
+          <input
+            type="email"
+            placeholder="email"
+            name="register_input"
+            class="register__input"
+            id="register-input"
+            required
+          />
+        </div>
+        <!-- Btn -->
+        <button
+          type="submit"
+          class="register__btn primary__btn"
+          id="register-btn"
+        >
+          Register
+        </button>
+      </form>
+    </dialog>
+
+    <!-- ========== MAIN ========== -->
+    <main class="main">
+      <!-- HERO SECTION (CAROUSEL) -->
+      <section class="hero__section" id="hero-section">
+        <div class="carousel__container">
+          <!-- Slide 1 -->
+          <div class="carousel__slide active" style="background-color: #d2e9f9;" data-slide="0">
+            <div class="carousel__content container">
+              <div class="carousel__text">
+                <div class="carousel__rating">
+                  <div class="stars">★★★★★</div>
+                  <span class="rating-val">4.9/5 stars</span>
+                </div>
+                <h1 class="carousel__title">The smart watch that checks your vitals.</h1>
+                <p class="carousel__description">Advanced ECG tracking, sleep diagnostics, and cellular alerts built directly into a premium titanium casing.</p>
+                <a href="#electronics-section" class="carousel__btn">SHOP SMARTWATCH</a>
+              </div>
+              <div class="carousel__image">
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=800&auto=format&fit=crop" alt="Smart Watch Pro">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel__slide" style="background-color: #ebdff6;" data-slide="1">
+            <div class="carousel__content container">
+              <div class="carousel__text">
+                <div class="carousel__rating">
+                  <div class="stars">★★★★★</div>
+                  <span class="rating-val">4.8/5 stars</span>
+                </div>
+                <h1 class="carousel__title">Tailored comfort for your active lifestyle.</h1>
+                <p class="carousel__description">Crafted from highly breathable premium cotton blends, perfect for daily errands, heavy workouts, or relaxed lounge days.</p>
+                <a href="#menswear-section" class="carousel__btn">SHOP STREETWEAR</a>
+              </div>
+              <div class="carousel__image">
+                <img src="https://i.pinimg.com/736x/ba/51/ce/ba51cebef5ea7a2e4e4dc4ef26c3d3be.jpg" alt="Comfort Streetwear">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel__slide" style="background-color: #e5f4e7;" data-slide="2">
+            <div class="carousel__content container">
+              <div class="carousel__text">
+                <div class="carousel__rating">
+                  <div class="stars">★★★★★</div>
+                  <span class="rating-val">4.9/5 stars</span>
+                </div>
+                <h1 class="carousel__title">The smart air fryer that cooks with air.</h1>
+                <p class="carousel__description">Prepare crispy, delicious meals with 10 presets and a dual touchscreen panel. The healthier choice for every dropshipping home.</p>
+                <a href="#homekitchen-section" class="carousel__btn">SHOP AIR FRYERS</a>
+              </div>
+              <div class="carousel__image">
+                <img src="https://images.unsplash.com/photo-1621972750749-0fbb1abb7736?q=80&w=800&auto=format&fit=crop" alt="Smart Air Fryer">
+              </div>
+            </div>
+          </div>
+
+          <!-- Indicators -->
+          <div class="carousel__dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEW ARRIVAL SECTION -->
+      <section class="arrival__section product__section" id="arrival-section">
+        <h2 class="section__title">New Arrival</h2>
+        <div class="product__wrapper" id="arrival-container">
+          <!-- new arrival will be dynamically added here -->
+        </div>
+        <button class="show-more__btn" id="arrival-show-more" style="display:none;">Show More</button>
+      </section>
+      <hr />
+      <!-- ELECTRONICS SECTION -->
+      <section class="electronics__section product__section" id="electronics-section">
+        <h2 class="section__title">Electronics & Gadgets</h2>
+        <div class="product__wrapper" id="electronics-container">
+          <!-- Electronics will be dynamically added here -->
+        </div>
+        <button class="show-more__btn" id="electronics-show-more" style="display:none;">Show More</button>
+      </section>
+      <hr />
+      <!-- MEN'S WEAR SECTION -->
+      <section class="menwear__section product__section" id="menswear-section">
+        <h2 class="section__title">Men's Fashion</h2>
+        <div class="product__wrapper" id="menswear-container">
+          <!-- Men's Wear will be dynamically added here -->
+        </div>
+        <button class="show-more__btn" id="menswear-show-more" style="display:none;">Show More</button>
+      </section>
+      <hr />
+      <!-- WOMEN'S WEAR SECTION -->
+      <section class="womenwear__section product__section" id="womenwear-section">
+        <h2 class="section__title">Women's Fashion</h2>
+        <div class="product__wrapper" id="womenwear-container">
+          <!-- Women's Wear will be dynamically added here -->
+        </div>
+        <button class="show-more__btn" id="womenwear-show-more" style="display:none;">Show More</button>
+      </section>
+      <hr />
+      <!-- HOME & KITCHEN SECTION -->
+      <section class="homekitchen__section product__section" id="homekitchen-section">
+        <h2 class="section__title">Home & Kitchen Appliances</h2>
+        <div class="product__wrapper" id="homekitchen-container">
+          <!-- Home & Kitchen will be dynamically added here -->
+        </div>
+        <button class="show-more__btn" id="homekitchen-show-more" style="display:none;">Show More</button>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <div class="footer__container">
+        <!-- Logo -->
+        <div class="footer__data">
+          <a href="/" class="footer__logo"> Vestia </a>
+          <span class="footer__description">
+            Your one-stop multi-vendor marketplace for electronics, fashion, and home essentials — delivered to your door.
+          </span>
+          <!-- Social Media Links -->
+          <div class="social__links">
+            <a href="#"><i class="ri-twitter-x-line"></i></a>
+            <a href="#"><i class="ri-facebook-line"></i></a>
+            <a href="#"><i class="ri-instagram-line"></i></a>
+          </div>
+          <hr />
+          <!-- CopyRight -->
+          <p class="footer__copyright">
+            Vestia &copy;2024-2025, All rights reserved | Developed with love by <a href="http://www.mrdasdev.in" target="_blank" style="color: #febd69;">Mr Das Developers</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =========== JAVASCRIPT FILE ============= -->
+    <script src="src/scripts/main.js" type="module"></script>
+  </body>
+</html>

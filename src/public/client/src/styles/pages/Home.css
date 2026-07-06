@@ -1,0 +1,316 @@
+/* =============================================
+   HERO CAROUSEL SECTION
+   ============================================= */
+
+.hero__section {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  height: 520px;
+  background-color: #f3f3f3;
+}
+
+.carousel__container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel__slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.carousel__slide.active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 2;
+}
+
+.carousel__content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  padding-inline: 2.5rem;
+  height: 100%;
+}
+
+.carousel__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  row-gap: 1.25rem;
+  animation: slideInText 0.8s ease-out;
+}
+
+.carousel__rating {
+  display: flex;
+  align-items: center;
+  column-gap: 0.5rem;
+}
+
+.carousel__rating .stars {
+  color: #f39c12;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+}
+
+.carousel__rating .rating-val {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2c3e50;
+  opacity: 0.8;
+}
+
+.carousel__title {
+  font-family: var(--font-inter);
+  font-size: 3rem;
+  font-weight: 800;
+  color: #111111;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.carousel__description {
+  font-size: 1rem;
+  color: #3f4e5e;
+  line-height: 1.6;
+  max-width: 550px;
+  font-weight: 500;
+}
+
+.carousel__btn {
+  display: inline-block;
+  background-color: #1c2738;
+  color: #ffffff !important;
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(28, 39, 56, 0.2);
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carousel__btn:hover {
+  background-color: #0b111a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(28, 39, 56, 0.35);
+}
+
+.carousel__image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  animation: slideInImg 0.8s ease-out;
+}
+
+.carousel__image img {
+  max-height: 400px;
+  max-width: 100%;
+  width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.1));
+  border-radius: 8px;
+}
+
+/* Navigation dots */
+.carousel__dots {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  column-gap: 0.6rem;
+  z-index: 10;
+}
+
+.carousel__dots .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  border: none;
+}
+
+.carousel__dots .dot.active {
+  background-color: #1c2738;
+  transform: scale(1.25);
+}
+
+/* Entry animations */
+@keyframes slideInText {
+  from { opacity: 0; transform: translateX(-30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInImg {
+  from { opacity: 0; transform: translateX(30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* =============================================
+   PRODUCT SECTION BOXES
+   ============================================= */
+
+.product__section {
+  max-width: 1380px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 4px;
+}
+
+/* Product wrapper grid */
+.product__wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+}
+
+/* =============================================
+   DEAL BADGES (Product Cards)
+   ============================================= */
+
+.deal-badge-container {
+  display: flex;
+  align-items: center;
+  column-gap: 6px;
+  margin-top: 4px;
+}
+
+.deal-discount-pill {
+  background-color: #cc0c39;
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+.deal-type-text {
+  color: #cc0c39;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.product__original-price-row {
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: #565959;
+}
+
+.product__original-price {
+  text-decoration: line-through;
+}
+
+.prime-badge-row {
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+  margin-top: 4px;
+}
+
+.delivery-tag {
+  font-size: 0.7rem;
+  color: #565959;
+}
+
+/* =============================================
+   MOBILE RESPONSIVE
+   ============================================= */
+
+@media (max-width: 768px) {
+  .hero__section {
+    height: auto;
+    min-height: auto;
+  }
+
+  .carousel__container {
+    height: auto;
+  }
+
+  .carousel__slide {
+    position: relative;
+    height: auto;
+    opacity: 0;
+    visibility: hidden;
+    display: none;
+  }
+
+  .carousel__slide.active {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .carousel__content {
+    grid-template-columns: 1fr;
+    padding-inline: 1.25rem;
+    padding-block: 2rem 3.5rem;
+    gap: 1rem;
+    text-align: center;
+    height: auto;
+  }
+
+  .carousel__text {
+    align-items: center;
+    row-gap: 0.75rem;
+    order: 2;
+  }
+
+  .carousel__image {
+    order: 1;
+    height: auto;
+  }
+
+  .carousel__image img {
+    max-height: 200px;
+  }
+
+  .carousel__title {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+  }
+
+  .carousel__description {
+    font-size: 0.85rem;
+  }
+
+  .carousel__btn {
+    padding: 0.75rem 1.75rem;
+    font-size: 0.8rem;
+  }
+
+  .carousel__dots {
+    bottom: 0.75rem;
+  }
+
+  .product__wrapper {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 0.75rem;
+  }
+}

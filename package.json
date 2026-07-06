@@ -1,0 +1,26 @@
+{
+  "name": "vestia-ecommerce",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["ecommerce", "dropshipping", "amazon-clone", "vestia"],
+  "author": "Mr Das Developers (www.mrdasdev.in)",
+  "license": "ISC",
+  "description": "Vestia — Multi-vendor dropshipping e-commerce platform built for India",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "mongodb-memory-server": "^11.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
